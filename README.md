@@ -1,8 +1,8 @@
 Öğrenciler için kitapları, filmleri, dersleri ve hedefleri ayrı uygulamalara dağılma sorununu, hepsini tek bir kişisel alanda toplayıp her günü renkli bir "yılım" takvimine işleyerek ve gelecekteki kendine tarihi gelene kadar açılmayan mektuplar yazdırarak çözen app.
 
-# Rafta
+# Kuytu
 
-**Canlı:** https://rafta.vercel.app ← *(deploy sonrası kendi linkinle değiştir)*
+**Canlı:** https://kuytu.vercel.app ← *(deploy sonrası kendi linkinle değiştir)*
 
 ![Ana sayfa](docs/screenshots/ana-sayfa.png)
 
@@ -27,7 +27,7 @@ Maskotumuz **Damla**, kitap okuyan bir mürekkep damlası; başlıkta el sallar,
 Arama çalışmazsa her şey elle de girilebilir.
 
 ### Eşsiz özellik
-Benzer uygulamalar ya sadece kitap ya sadece film ya da sadece ders takibi yapıyor. Rafta üçünü tek yerde birleştiriyor ve hepsini **“Odanın yılı”** takviminde, aynı gün yaptığın şeylerin renklerini karıştırarak tek bakışta gösteriyor. Mektuplar da tarihi gelene kadar açılmıyor. Hesap ve sunucu gerekmez.
+Benzer uygulamalar ya sadece kitap ya sadece film ya da sadece ders takibi yapıyor. Kuytu üçünü tek yerde birleştiriyor ve hepsini **“Odanın yılı”** takviminde, aynı gün yaptığın şeylerin renklerini karıştırarak tek bakışta gösteriyor. Mektuplar da tarihi gelene kadar açılmıyor. Hesap ve sunucu gerekmez.
 
 ## Ekran görüntüleri
 
@@ -46,8 +46,8 @@ Benzer uygulamalar ya sadece kitap ya sadece film ya da sadece ders takibi yapı
 ## Kurulum
 
 ```bash
-git clone https://github.com/tuana0410/rafta.git
-cd rafta
+git clone https://github.com/tuana0410/kuytu.git
+cd kuytu
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # dist/ klasörüne üretim çıktısı

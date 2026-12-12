@@ -1,6 +1,6 @@
 # Benzer projeler karşılaştırması
 
-Rafta'nın iki ana parçasına (zaman kapsülü mektup + kitap rafı) en çok benzeyen, sitesi yayında olan iki GitHub projesi.
+Kuytu'nun iki ana parçasına (zaman kapsülü mektup + kitap rafı) en çok benzeyen, sitesi yayında olan iki GitHub projesi.
 
 > ✏️ **Test notları** bölümlerini siteleri kendin açıp doldur: ana akış, telefon görünümü (tarayıcıda F12 → telefon simgesi), boş/hatalı girdi, metin ve tasarımda “slop”.
 
@@ -52,9 +52,9 @@ Rafta'nın iki ana parçasına (zaman kapsülü mektup + kitap rafı) en çok be
 
 ---
 
-## Rafta neyi farklı yapıyor
+## Kuytu neyi farklı yapıyor
 
-| | FutureMe | MyReads | **Rafta** |
+| | FutureMe | MyReads | **Kuytu** |
 |---|---|---|---|
 | Geleceğe mektup | ✅ (e-posta ile) | ❌ | ✅ tarihe kadar kilitli, mektup kutusunda geri sayım |
 | Kitap rafları | ❌ | ✅ | ✅ + kendi sıran + kitap başına fikir |
@@ -64,4 +64,4 @@ Rafta'nın iki ana parçasına (zaman kapsülü mektup + kitap rafı) en çok be
 | Hesap / e-posta gerekir mi | e-posta | hayır | **hayır** |
 | Sunucu gerekir mi | evet | evet (Udacity API) | **hayır**, her şey tarayıcıda |
 
-**Rafta'nın zayıf yanı (dürüst not):** Veriler tek tarayıcıda duruyor. Telefon ile bilgisayar arasında senkronize olmuyor ve mektup e-postayla gelmiyor, uygulamayı açman gerekiyor. Sonraki sürüm için: JSON olarak dışa/içe aktarma.
+**Kuytu'nun zayıf yanı (dürüst not):** Veriler tek tarayıcıda duruyor. Telefon ile bilgisayar arasında senkronize olmuyor ve mektup e-postayla gelmiyor, uygulamayı açman gerekiyor. Sonraki sürüm için: JSON olarak dışa/içe aktarma.

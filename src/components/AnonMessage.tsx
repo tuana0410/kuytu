@@ -26,7 +26,7 @@ export default function AnonMessage() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: 'Rafta: yeni anonim mesaj',
+          subject: 'Kuytu: yeni anonim mesaj',
           message: message.trim(),
           botcheck: (form.elements.namedItem('botcheck') as HTMLInputElement).checked,
         }),

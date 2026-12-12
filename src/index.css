@@ -661,7 +661,7 @@ body { background: var(--paper); }
 
 
 /* =====================================================================
-   RAFTA × BLOOMODORO TEMASI
+   KUYTU × BLOOMODORO TEMASI
    kalın çizgi, sert gölge, pastel renkler, Outfit, telefon kartı
    ===================================================================== */
 :root {
@@ -1013,7 +1013,7 @@ input:focus, textarea:focus, select:focus { outline: none; box-shadow: var(--sha
 
 
 /* =====================================================================
-   RAFTA PASTEL TEMASI (en sonda: önceki kuralları ezer)
+   KUYTU PASTEL TEMASI (en sonda: önceki kuralları ezer)
    ince çizgi, pastel kartlar, lacivert buton, fosforlu başlık
    ===================================================================== */
 :root {

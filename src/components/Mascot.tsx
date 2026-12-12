@@ -1,4 +1,4 @@
-/** Rafta'nın maskotu "Damla": kitap okuyan sevimli bir mürekkep damlası. */
+/** Kuytu'nun maskotu "Damla": kitap okuyan sevimli bir mürekkep damlası. */
 type Pose = 'read' | 'wave' | 'sleep' | 'happy'
 
 export function MascotBody({ pose = 'read', x = 0, y = 0, s = 1 }: { pose?: Pose; x?: number; y?: number; s?: number }) {

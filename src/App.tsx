@@ -47,7 +47,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    document.title = page === 'room' ? 'Rafta · Odan' : `${TITLE[page]} · Rafta`
+    document.title = page === 'room' ? 'Kuytu · Odan' : `${TITLE[page]} · Kuytu`
     window.scrollTo({ top: 0 })
   }, [page])
 
