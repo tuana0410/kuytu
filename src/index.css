@@ -1275,3 +1275,13 @@ input:focus, textarea:focus, select:focus { box-shadow: 0 0 0 3px var(--sky); }
   .hero-doodle { font-size: 2.6rem; right: .8rem; top: 1rem; transform: rotate(-8deg); }
 }
 .tg-body { margin-bottom: 14px; } .tg-hours span:first-child { transform: translateY(0); }
+
+/* ===== Menü yerleşimi: içeriğin üstüne binmesin ===== */
+.bl-header { order: 0; }
+.bl-nav { order: 1; position: static; margin: 0 auto 1.2rem; width: 100%; max-width: 640px; }
+.ink-page { order: 2; }
+@media (max-width: 760px) {
+  .bl-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; max-width: none; margin: 0; border-radius: 22px 22px 0 0; border-bottom: none; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 24px rgba(27,27,47,.1); }
+  .bl-app { padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
+  .bl-stage { padding-bottom: 0; }
+}
