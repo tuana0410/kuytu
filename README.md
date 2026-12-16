@@ -2,7 +2,7 @@
 
 # Kuytu
 
-**Canlı:** https://kuytu.vercel.app ← *(deploy sonrası kendi linkinle değiştir)*
+**Canlı:** https://kuytu.vercel.app
 
 ![Ana sayfa](docs/screenshots/ana-sayfa.png)
 
