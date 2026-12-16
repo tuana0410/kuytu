@@ -2,7 +2,7 @@ An app for students that keeps books, films and classes in one place instead of 
 
 # Kuytu
 
-**Live:** https://kuytu.vercel.app
+**Live:** https://tuana0410.github.io/kuytu (also on https://kuytu.vercel.app)
 
 ![Home page](docs/screenshots/ana-sayfa.png)
 
