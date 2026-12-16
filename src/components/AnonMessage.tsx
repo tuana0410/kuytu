@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 // Web3Forms erişim anahtarı herkese açık olacak şekilde tasarlanmıştır, repoda durabilir.
 // web3forms.com'dan aldığın anahtarı buraya yapıştır.
-const WEB3FORMS_KEY = 'BURAYA_WEB3FORMS_ANAHTARINI_YAPISTIR'
+const WEB3FORMS_KEY = 'f960abaf-c04d-4a98-ac1d-f6e1bd0c0b16'
 
 type Status = 'idle' | 'sending' | 'ok' | 'error'
 
