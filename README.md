@@ -1,69 +1,69 @@
-Öğrenciler için kitapları, filmleri, dersleri ve hedefleri ayrı uygulamalara dağılma sorununu, hepsini tek bir kişisel alanda toplayıp her günü renkli bir "yılım" takvimine işleyerek ve gelecekteki kendine tarihi gelene kadar açılmayan mektuplar yazdırarak çözen app.
+An app for students that keeps books, films and classes in one place instead of three separate apps, and colours every day on a year calendar based on what you did that day.
 
 # Kuytu
 
-**Canlı:** https://kuytu.vercel.app
+**Live:** https://kuytu.vercel.app
 
-![Ana sayfa](docs/screenshots/ana-sayfa.png)
+![Home page](docs/screenshots/ana-sayfa.png)
 
-## Neler var?
+## What's inside
 
-| Bölüm | Ne yapıyor |
+| Section | What it does |
 |---|---|
-| 🏠 **Ana sayfa – Odanın yılı** | Her gün bir kare: kitap okuduğun günler yeşil, film/dizi eklediğin günler mavi, ders görevi bitirdiğin günler turuncu. Aynı gün birden çok şey yaptıysan renkler karışır (iki ya da üç parçaya bölünür). Son 13 hafta ya da bütün yıl. Bir güne tıklayınca ajandada o gün açılır. Ekstra veri girmen gerekmez, diğer bölümlerden kendi dolar. |
-| 📚 **Kitaplık** | Kitaplar kapaklarından üretilen sırtlarla raflara dizilir, bazıları önden durur; üzerine gelince kapak, puan ve durum görünür. Kendi raflarını oluştur, kitapları sürükleyip taşı, sırt/kapak görünümü arasında geç. Her kitabın sayfası: puan, sayfa notları, alıntılar, yorum. Okuduğun kitabın ilerlemesi, okuma serisi, yıllık hedef ve “bu akşam ne okusam?” önerisi. |
-| 📺 **İzlence** | Film ve diziler DVD olarak rafa dizilir; seçtiğin yapımın posteri televizyonda oynar. Yanda numarası, puanı, eklenme tarihi ve yorumun. Kumandayla önceki/sonraki yapıma geç. Kendi DVD raflarını oluştur, sürükle-bırak. |
-| 📓 **Akademik ajanda** | **Özet:** bu haftanın işleri, gecikenler, sıradaki teslimler (ders, teslim tarihi, öncelik etiketleriyle) ve sınav geri sayımı. **Hafta:** 08:00–22:00 saatli ders programı; ders saatlerini bir kez gir, her hafta tekrar etsin. **Ay:** aylık takvim. **Gün:** günlük yapılacaklar. Ayrıca sınav haftası ve ders notları. |
-| ✉️ **Mektuplar** | Zaman kapsülü: gelecekteki kendine mektup yaz, açılış tarihini seç; o güne kadar kilitli kalır. |
-| 💬 **Not** | Anonim mesaj kutusu (Web3Forms); ad ve e-posta istemez. |
+| **Home – Year calendar** | One square for every day: green for days you read, blue for days you added a film or series, orange for days you finished a class task. If you did more than one on the same day, the square is split between the colours. Shows the last 13 weeks or the whole year. Clicking a day opens it in the planner. You don't enter anything extra, it fills itself from the other sections. |
+| **Library** | Books sit on shelves with spines made from their covers, and some face forward. Hovering shows the cover, rating and status. You can create your own shelves, drag books between them and switch between spine and cover view. Each book has its own page with a rating, page notes, quotes and a review. Also shows reading progress, a reading streak and a yearly goal. |
+| **Watchlist (İzlence)** | Films and series are lined up on a shelf as DVDs, and the poster of the one you pick plays on a TV. Next to it you see its number, rating, the date you added it and your comment. The remote moves to the previous or next title. Custom DVD shelves with drag and drop. |
+| **Planner (Ajanda)** | **Overview:** this week's tasks, overdue ones, upcoming deadlines (with class, due date and priority) and an exam countdown. **Week:** an hourly timetable from 08:00 to 22:00; enter class hours once and they repeat every week. **Month:** a monthly calendar. **Day:** daily to-dos. There are also an exam week view and notes per class. |
+| **Letters** | Write a letter to your future self and pick an opening date. It stays locked until that day. |
+| **Note** | An anonymous message box (Web3Forms). It doesn't ask for a name or email. |
 
-Maskotumuz **Damla**, kitap okuyan bir mürekkep damlası; başlıkta el sallar, izlencede televizyonun yanında oturur.
+The mascot is **Damla**, an ink drop who reads books. She waves in the header and sits next to the TV in the watchlist.
 
-### İsimle arama (API anahtarı gerekmez)
-- **Kitap:** Google Books + Open Library: adını yaz, kapağı, yazarı ve sayfa sayısı gelsin.
-- **Film:** iTunes Search API: poster ve yıl.
-- **Dizi:** TVmaze: poster ve tür.
+### Search by title (no API key needed)
+- **Books:** Google Books + Open Library, for the cover, author and page count.
+- **Films:** iTunes Search API, for the poster and year.
+- **Series:** TVmaze, for the poster and genre.
 
-Arama çalışmazsa her şey elle de girilebilir.
+If search doesn't work, everything can also be entered by hand.
 
-### Eşsiz özellik
-Benzer uygulamalar ya sadece kitap ya sadece film ya da sadece ders takibi yapıyor. Kuytu üçünü tek yerde birleştiriyor ve hepsini **“Odanın yılı”** takviminde, aynı gün yaptığın şeylerin renklerini karıştırarak tek bakışta gösteriyor. Mektuplar da tarihi gelene kadar açılmıyor. Hesap ve sunucu gerekmez.
+### What makes it different
+Similar apps track only books, only films or only classes. Kuytu keeps all three in one place and shows them together on the year calendar, mixing the colours of the things you did on the same day. Letters can't be opened before their date. No account or server is needed.
 
-## Ekran görüntüleri
+## Screenshots
 
-*(Görüntülerdeki kapak ve posterler örnek test görselleridir.)*
+*(The covers and posters in these screenshots are test images.)*
 
-| Kitaplık | İzlence |
+| Library | Watchlist |
 |---|---|
 | ![](docs/screenshots/kitaplik.png) | ![](docs/screenshots/izlence.png) |
 
-| Ajanda – özet | Ajanda – haftalık program |
+| Planner – overview | Planner – weekly timetable |
 |---|---|
 | ![](docs/screenshots/ajanda-ozet.png) | ![](docs/screenshots/ajanda-hafta.png) |
 
-![Telefon](docs/screenshots/telefon.png)
+![Phone](docs/screenshots/telefon.png)
 
-## Kurulum
+## Setup
 
 ```bash
 git clone https://github.com/tuana0410/kuytu.git
 cd kuytu
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # dist/ klasörüne üretim çıktısı
+npm run build    # production build in dist/
 ```
 
-Giriş gerekmez, deneme hesabı yok: açıp kullanmaya başlarsın.
+No login and no demo account: open it and start using it.
 
-## Teknik notlar
+## Technical notes
 
-- React 19 + TypeScript + Vite, harici UI kütüphanesi yok. Yazı tipi Outfit (`@fontsource/outfit`, projeye gömülü).
-- Tüm veriler tarayıcının `localStorage`'ında tutulur, sunucuya gönderilmez. Tarayıcı verisi silinirse veriler de gider.
-- Mektup içeriği göz ucuyla okunmasın diye kodlanarak saklanır. Bu **şifreleme değildir**: geliştirici araçlarını bilen biri okuyabilir.
-- Anonim mesaj kutusu [Web3Forms](https://web3forms.com) kullanır. Erişim anahtarı herkese açık olacak şekilde tasarlandığı için `src/components/AnonMessage.tsx` içinde durur. Başka API anahtarı yoktur, bu yüzden `.env.example` gerekmez.
-- Boş ya da hatalı girdilerde (boş ad, geçersiz yıl ya da sayfa, geçmiş açılış tarihi, bitişi başlangıçtan önce olan ders saati) uygulama çökmez, açıklayıcı hata mesajı gösterir.
+- React 19 + TypeScript + Vite, no UI library. The font is Outfit (`@fontsource/outfit`, bundled with the project).
+- All data is stored in the browser's `localStorage` and is never sent to a server. If the browser data is cleared, the data is gone too.
+- Letters are stored encoded so they can't be read at a glance. This is **not encryption**: someone who knows the developer tools can read them.
+- The anonymous message box uses [Web3Forms](https://web3forms.com). Its access key is meant to be public, so it lives in `src/components/AnonMessage.tsx`. There are no other API keys, so there is no `.env.example`.
+- Empty or invalid input (an empty title, an invalid year or page number, an opening date in the past, a class that ends before it starts) doesn't crash the app; it shows an error message that explains the problem.
 
-Benzer projelerin karşılaştırması: [docs/karsilastirma.md](docs/karsilastirma.md)
+Comparison with similar projects: [docs/karsilastirma.md](docs/karsilastirma.md)
 
-## Lisans
+## License
 MIT
